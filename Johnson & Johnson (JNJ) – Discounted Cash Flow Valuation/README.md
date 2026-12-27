@@ -21,6 +21,14 @@ This update moves the model forward a year. It starts from 2025 actual results, 
 
 JNJ closed at $257.76 on 24 December 2026, so the model's value is about 22% below the market price. The peer comparison gives $177 to $198 per share.
 
+| Case | Value per share | Sales growth a year, 2026 to 2031 | Operating margin in 2031 |
+|---|---|---|---|
+| Bear | $169.54 | 3.7% | 26.6% |
+| Base | $202.06 | 5.4% | 28.5% |
+| Bull | $241.67 | 7.5% | 30.5% |
+
+The bear and bull cases mix sourced figures with judgement. The Assumptions sheet says which is which.
+
 ## Methodology
 The valuation follows a standard unlevered DCF approach:
 
@@ -36,13 +44,14 @@ This approach isolates operating performance from financing decisions and reflec
 ## Model Structure
 The Excel model is organized into clearly defined sections:
 
-- **Assumptions**: Every input once, with its date, source and reason
+- **Assumptions**: Every input once, with its date, source and reason, plus one switch that picks the bear, base or bull case
 - **Assumption review**: Each 2025 assumption against the current one, and its effect on the price
 - **Operating Forecast**: Revenue, operating income, depreciation, CapEx, and working capital projections
 - **WACC**, **FCF**, **Terminal Value** and **Discounting**: Step-by-step valuation
 - **EV to Equity Value**: Conversion of enterprise value to equity value per share
 - **FULL DCF**: The whole valuation on one page
-- **Sensitivity**: WACC, terminal growth, beta and risk premium tables, plus five full cases
+- **Cases**: Bear, base and bull worked out in full, side by side
+- **Sensitivity**: Four tables (WACC and terminal growth, beta and risk premium, beta and Treasury yield, sales growth and margin), plus five what-if cases
 - **Price bridge**: What moved the price from the 2025 version to this one
 - **Financial statements**: Income statement, cash flow and balance sheet, 2021 to 2025
 - **Sources and open items**: Where each figure comes from and what is still open
@@ -80,7 +89,8 @@ The 2026 update adds 2025 results and the latest balance sheet from JNJ's SEC fi
 ## Key Insights
 - Valuation is highly sensitive to WACC and terminal growth assumptions, as expected for a mature large-cap company
 - Beta matters most: with JNJ's own five-year beta of 0.235 the value is $277, and with the 0.54 used here it is $202
-- Even at JNJ's own growth and margin targets the model gives $235, below the market price
+- Even at JNJ's own growth and margin targets the model gives $233, below the market price
+- The terminal value is about 80% of enterprise value, so most of the price depends on what happens after 2031
 - Conservative normalization choices lead to intrinsic values that may differ materially from current market prices
 - The model focuses on sustainable cash flows rather than short-term accounting noise or one-off items
 
